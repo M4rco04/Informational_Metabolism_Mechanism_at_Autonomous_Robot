@@ -1,0 +1,1 @@
+# Informational_Metabolism_Mechanism_at_Autonomous_Robot
